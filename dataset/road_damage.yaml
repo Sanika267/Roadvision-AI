@@ -1,0 +1,8 @@
+path: C:\Users\ADMIN\Desktop\Roadvision AI\dataset\road_damage
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: pothole
+  1: crack
+  2: manhole

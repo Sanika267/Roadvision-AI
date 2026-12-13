@@ -1,0 +1,7 @@
+timestamp,latitude,longitude,class,confidence,priority,score,traffic,severity
+2026-12-13 10:50:17,0.0,0.0,pothole,0.207,High,90,Medium,Medium
+2026-12-13 10:50:17,0.0,0.0,crack,0.155,High,90,Medium,Medium
+2026-12-13 11:02:22,0.0,0.0,crack,0.109,Medium,50,Medium,Medium
+2026-12-13 11:02:25,0.0,0.0,crack,0.109,Medium,50,Medium,Medium
+2026-12-13 11:02:53,0.0,0.0,crack,0.102,Medium,50,Medium,Medium
+2026-12-13 11:11:44,0.0,0.0,crack,0.109,Medium,50,Medium,Medium

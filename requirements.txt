@@ -1,0 +1,11 @@
+
+ultralytics
+opencv-python-headless
+numpy
+pandas
+Pillow
+matplotlib
+scikit-learn
+streamlit
+folium
+streamlit-folium
